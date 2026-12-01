@@ -1,35 +1,104 @@
-# World Happiness Report 2026 — Course Project
+# World Happiness Report 2026 | DS 4021 Final Project
 
-Analysis of the World Happiness Report 2026 data (Figure 2.1, 2011–2025): national
-life evaluations (Cantril ladder, 3-year average) and the share explained by GDP per
-capita, social support, healthy life expectancy, freedom, generosity and perceptions
-of corruption.
+**Group members:** Zach Eklund, Angel Lai, and Isabelle Lee  
+**Course:** DS 4021, University of Virginia
 
-## Repository structure
+## Research Question
 
+From 2019 to 2025, how much of a country’s national happiness can be attributed
+to GDP relative to healthy life expectancy, social support, freedom to make life
+choices, generosity, or corruption perception?
+
+We interpret “attributed to” as the contribution estimated by the World
+Happiness Report’s regression, measured in points on the 0–10 life evaluation
+scale relative to the report’s benchmark. We compare the six published
+contribution scores and evaluate how well different regression models predict
+national life evaluation from those scores.
+
+## Repository Contents
+
+The repository contains the original data and the project’s working and reporting
+sets. It also houses the descriptive analysis, individual modeling notebooks,
+final reporting-set evaluation, and final report.
+
+### 1. Software and Platform
+
+- **Python:** [version used]
+- **Notebook environment:** Jupyter Notebook
+- **Operating system:** [operating system(s) used to run the notebooks]
+- **Packages:** pandas, NumPy, scikit-learn, Matplotlib, seaborn, and PyTorch
+
+To install the project packages in your Python environment:
+
+```bash
+python -m pip install notebook pandas numpy scikit-learn matplotlib seaborn torch
 ```
-Data/
-  raw/WHR26_Data_Figure_2.1.xlsx   original download (2,116 country-year rows)
-  working_set.csv                  80% — used for all exploration and modeling
-  reporting_set.csv                20% — HELD OUT, untouched until the final phase
-  reporting_set.sha256             checksum proving the reporting set is unchanged
-src/make_split.py                  script that produced the split
-Results/                           final results (added at end of course)
-Report/                            final report (added at end of course)
+
+Open the repository in Jupyter and select the Python kernel where the packages
+are installed. Run each notebook from top to bottom.
+
+### 2. Map of Project Files
+
+The tree below shows the intended final repository layout.
+
+```text
+.
+├── README.md
+├── Data/
+│   ├── raw/
+│   │   └── WHR26_Data_Figure_2.1.xlsx
+│   ├── working_set.csv
+│   ├── reporting_set.csv
+│   └── reporting_set.sha256
+├── NOTEBOOKS/
+│   ├── descriptive_analysis.ipynb
+│   ├── zach_ridge_svr.ipynb
+│   ├── ensemble_models.ipynb
+│   ├── pytorch_neural_network.ipynb
+│   └── final_reporting_evaluation.ipynb
+├── OUTPUT/                          # Figures or tables saved outside notebooks
+├── src/
+│   └── make_split.py
+└── final_report.pdf
 ```
 
-## Reporting set (20% hold-out)
+### 3. Group Member Responsibilities
 
-- 424 of 2,116 rows, drawn at random with `random_state=42`, stratified by `Year`
-  so every year 2011–2025 is represented in the same proportion.
-- **Do not open, explore or train on `Data/reporting_set.csv` until the final phase.**
-- Verify it is untouched: `sha256sum -c Data/reporting_set.sha256`
-  (expected: `45d1254d6b703947b1b47acda7a9ce2646e7216a59220ab033002d6ba6e3f242`).
+| Group member | Individual modeling assignment | Notebook |
+| --- | --- | --- |
+| Zach Eklund | Penalized linear regression (Ridge) and Support Vector Regression (SVR) | `NOTEBOOKS/zach_ridge_svr.ipynb` |
+| Angel Lai | [Confirm assignment] | [Confirm notebook filename] |
+| Isabelle Lee | [Confirm assignment] | [Confirm notebook filename] |
 
-## Data notes
+The two remaining assignments are a bagging-type model plus a boosting-type
+model, and a neural network implemented and trained in PyTorch.
 
-- Columns: Year, Rank, Country name, Life evaluation (3-year average), Lower/Upper
-  whisker, six "Explained by" components, Dystopia + residual.
-- The whiskers and "Explained by" columns are missing for roughly half the rows
-  (earlier years), so they will need handling in the working set.
-- Source: World Happiness Report 2026, Data for Figure 2.1 — https://worldhappiness.report/
+## Data and Evaluation
+
+The original workbook contains 2,116 country-year rows. The outcome is the
+three-year average national life evaluation score from the Gallup World Poll.
+The six predictors are the published `Explained by` contributions for log GDP
+per capita, social support, healthy life expectancy, freedom to make life choices,
+generosity, and perceptions of corruption.
+
+- **Working set (`Data/working_set.csv`):** 1,692 rows from the original split.
+  Use this file for descriptive analysis, training, cross-validation, and model
+  selection. The modeling analysis focuses on 2019–2025 observations with all
+  six contribution scores and the outcome available.
+- **Reporting set (`Data/reporting_set.csv`):** The original 424 held-out rows,
+  selected with `random_state=42` and stratified by `Year`. Use this file only
+  for the final evaluation, after selecting the model and its hyperparameters
+  using the working set.
+- **Split script (`src/make_split.py`):** Documents how the original 80/20
+  split was created.
+
+To verify the reporting-set checksum from the repository root:
+
+```bash
+sha256sum -c Data/reporting_set.sha256
+```
+
+### Data Source
+
+[World Happiness Report 2026 — Data for Figure 2.1](https://www.worldhappiness.report/data-sharing/)  
+[World Happiness Report 2026 — Chapter 2 and variable definitions](https://files.worldhappiness.report/WHR26_Ch02.pdf)
