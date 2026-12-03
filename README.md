@@ -67,11 +67,8 @@ The tree below shows the intended final repository layout.
 | Group member | Individual modeling assignment | Notebook |
 | --- | --- | --- |
 | Zach Eklund | Penalized linear regression (Ridge) and Support Vector Regression (SVR) | `NOTEBOOKS/zach_ridge_svr.ipynb` |
-| Angel Lai | [Confirm assignment] | [Confirm notebook filename] |
+| Angel Lai | Neural network implemented and trained in PyTorch | [Confirm notebook filename] |
 | Isabelle Lee | Bagging-type model (Random Forest) and Boosting-type model (Gradient Boosting) | [Confirm notebook filename] |
-
-The two remaining assignments are a bagging-type model plus a boosting-type
-model, and a neural network implemented and trained in PyTorch.
 
 ## Data and Evaluation
 
