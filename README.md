@@ -5,9 +5,7 @@
 
 ## Research Question
 
-From 2019 to 2025, how much of a country’s national happiness can be attributed
-to GDP relative to healthy life expectancy, social support, freedom to make life
-choices, generosity, or corruption perception?
+Using data from 2019 to 2025, which model best predicts national life evaluation from six country-level factors (GDP, healthy life expectancy, social support, freedom to make life choices, generosity, and perceptions of corruption), and how large is GDP's contribution relative to the other five?
 
 We interpret “attributed to” as the contribution estimated by the World
 Happiness Report’s regression, measured in points on the 0–10 life evaluation
