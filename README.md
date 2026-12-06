@@ -53,8 +53,8 @@ The tree below shows the intended final repository layout.
 ├── NOTEBOOKS/
 │   ├── descriptive_analysis.ipynb
 │   ├── zach_ridge_svr.ipynb
-│   ├── ensemble_models.ipynb
-│   ├── pytorch_neural_network.ipynb
+│   ├── isabelle_randforest_gradboosting.ipynb
+│   ├── Angel_Lai_Neural_Network.ipynb
 │   └── final_reporting_evaluation.ipynb
 ├── OUTPUT/                          # Figures or tables saved outside notebooks
 ├── src/
