@@ -7,11 +7,7 @@
 
 Using data from 2019 to 2025, which model best predicts national life evaluation from six country-level factors (GDP, healthy life expectancy, social support, freedom to make life choices, generosity, and perceptions of corruption), and how large is GDP's contribution relative to the other five?
 
-We interpret “attributed to” as the contribution estimated by the World
-Happiness Report’s regression, measured in points on the 0–10 life evaluation
-scale relative to the report’s benchmark. We compare the six published
-contribution scores and evaluate how well different regression models predict
-national life evaluation from those scores.
+In our research question, a factor's "contribution" is the World Happiness Report's published contribution score for that factor. It is measured in points on the 0–10 life evaluation scale, relative to the report's benchmark (the lowest observed value on each factor). We compare the average contributions of the six factors to see how large GDP's contribution is relative to the others, and we evaluate which regression model best predicts national life evaluation from those scores.
 
 ## Repository Contents
 
