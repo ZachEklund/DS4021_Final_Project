@@ -17,9 +17,9 @@ final reporting-set evaluation, and final report.
 
 ### 1. Software and Platform
 
-- **Python:** 3.10–3.13 (Zach: 3.13.5; Angel: 3.10.12; Isabelle: [her version])
+- **Python:** 3.10–3.13 (Zach: 3.13.5; Angel: 3.10.12; Isabelle:
 - **Notebook environment:** Jupyter Notebook
-- **Operating system:** macOS and Windows [change to what each of you actually used]
+- **Operating system:** macOS and Windows 
 - **Packages:** pandas, NumPy, scikit-learn (1.6+), Matplotlib, seaborn, and PyTorch (2.4+)
 
 To install the project packages in your Python environment:
