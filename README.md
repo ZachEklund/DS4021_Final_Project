@@ -17,10 +17,10 @@ final reporting-set evaluation, and final report.
 
 ### 1. Software and Platform
 
-- **Python:** [version used]
+- **Python:** 3.10–3.13 (Zach: 3.13.5; Angel: 3.10.12; Isabelle: [her version])
 - **Notebook environment:** Jupyter Notebook
-- **Operating system:** [operating system(s) used to run the notebooks]
-- **Packages:** pandas, NumPy, scikit-learn, Matplotlib, seaborn, and PyTorch
+- **Operating system:** macOS and Windows [change to what each of you actually used]
+- **Packages:** pandas, NumPy, scikit-learn (1.6+), Matplotlib, seaborn, and PyTorch (2.4+)
 
 To install the project packages in your Python environment:
 
@@ -33,7 +33,7 @@ are installed. Run each notebook from top to bottom.
 
 ### 2. Map of Project Files
 
-The tree below shows the intended final repository layout.
+The tree below shows the repository layout
 
 ```text
 .
