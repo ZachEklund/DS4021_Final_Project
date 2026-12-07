@@ -1,0 +1,4 @@
+Model,MSE,R²,RMSE,MAE
+Neural network – cross-validation (training set),0.355,0.702,0.591,0.464
+Neural network – reporting set,0.332,0.762,0.576,0.448
+Mean-only baseline – reporting set,1.398,-0.003,1.183,0.98
